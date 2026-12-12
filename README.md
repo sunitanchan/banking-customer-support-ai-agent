@@ -30,6 +30,8 @@ app/
 data/             # Local SQLite database (ignored by Git)
 Image/            # Dashboard screenshots
 streamlit_app.py  # Streamlit user interface
+Banking_Customer_Support_AI_Agent.ipynb  # Submission/source walkthrough
+SUBMISSION_WRITEUP.md  # Project write-up source
 run_app.bat       # Windows launcher
 requirements.txt
 .env.example
@@ -62,6 +64,8 @@ Open [http://localhost:8501](http://localhost:8501) while the local server is ru
 The **Model evaluation** tab runs a fixed classification QA set and reports routing accuracy and category coverage. Sample response checks for personalization, empathy, and status clarity are heuristic indicators, not human quality ratings. Evaluation scenarios do not create tickets.
 
 The **Logs & traces** tab displays saved interactions, classifier output, agent path, responses, ticket IDs/actions, and success rate. Users can optionally rate helpfulness. Feedback is retained for review and does not automatically train or alter the model.
+
+For an educational walkthrough and submission summary, see [`Banking_Customer_Support_AI_Agent.ipynb`](Banking_Customer_Support_AI_Agent.ipynb) and [`SUBMISSION_WRITEUP.md`](SUBMISSION_WRITEUP.md).
 
 ## Agent flow
 
